@@ -2,6 +2,10 @@
 
 A Machine Learning web application that classifies SMS messages as Spam or Not Spam using Natural Language Processing (NLP) and Streamlit.
 
+## Preview
+
+![SMS Spam Detection App](screenshots/homepage.png)
+
 ## Features
 
 - Detects Spam and Not Spam SMS
